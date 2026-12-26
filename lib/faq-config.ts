@@ -124,6 +124,21 @@ export const FAQ_DOMAIN_OVERRIDES: Record<string, FAQ[]> = {
       answer: "Yes — liens are typically resolved at closing from sale proceeds. Dr. Jan has handled HOA lien situations before and works with a title team that resolves these efficiently. Call 702-500-1955 for a confidential consultation." },
   ],
 
+  "searchforhomesinsummerlin.com": [
+    { question: "How big is Summerlin, and how old is it?",
+      answer: "Summerlin covers 22,500 acres on the western edge of the Las Vegas Valley, at the base of Red Rock Canyon. Building began in 1990, and about 132,000 people live there (Howard Hughes Holdings, end of 2025)." },
+    { question: "Which ZIP codes are in Summerlin?",
+      answer: "Most Summerlin homes are in 89134, 89135, 89138 and 89144, with parts of 89128, 89145 and 89148. Summerlin's own boundary decides whether a home is in Summerlin, not the ZIP code, so Dr. Jan checks each address against the master plan map before you make an offer." },
+    { question: "Is new construction still being built in Summerlin?",
+      answer: "Yes. Howard Hughes reported about 1,978 acres of residential land still to sell at the end of 2025, with residential sell-out projected for 2043. Newer areas such as Grand Park and Kestrel are still opening parks, including Council Park in December 2025 and Bluebird Park in April 2026." },
+    { question: "What is in Downtown Summerlin?",
+      answer: "Downtown Summerlin is a 400-acre walkable center with more than 800,000 square feet of shops and restaurants, Red Rock Casino Resort, City National Arena (the Vegas Golden Knights' practice rink) and Las Vegas Ballpark, home of the Las Vegas Aviators." },
+    { question: "What is the market like for Summerlin buyers right now?",
+      answer: "Valley-wide, Las Vegas REALTORS reported a $476,000 median house price for November 2026, down 2.7% from a year earlier, with nearly seven months of supply. That gives buyers more choice and more room to negotiate than a year ago. Summerlin prices vary a lot by village, so Dr. Jan pulls recent Summerlin sales for your village and price range before you write an offer." },
+    { question: "How much outdoor space does Summerlin have?",
+      answer: "More than 300 parks, over 200 miles of trails and 10 golf courses, according to Summerlin. Red Rock Canyon National Conservation Area borders the community, with its 13-mile Scenic Drive." },
+  ],
+
   "yourdivorcerealtor.com": [
     { question: "Can I sell my home during a divorce?",
       answer: "Yes. A divorce doesn't stop a sale — it just requires both spouses to agree or a court order. Dr. Jan handles court-ordered sales with complete discretion. She's worked with family law attorneys across Las Vegas and understands the documentation required." },

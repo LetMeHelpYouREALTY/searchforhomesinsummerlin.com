@@ -6,16 +6,14 @@ import ReviewsSection from "@/components/sections/ReviewsSection";
 import FAQSection from "@/components/sections/FAQSection";
 import Footer from "@/components/layouts/Footer";
 import Link from "next/link";
-import {
-  Phone,
-  Home as HomeIcon,
-  TrendingUp,
-  Shield,
-  Users,
-} from "lucide-react";
+import { Phone, Trees, MapPin, Mountain, Building2 } from "lucide-react";
 import { getPageDomainConfig } from "@/lib/get-domain-config";
 import { getFaqsForDomain } from "@/lib/faq-config";
-import { SITE_DOMAIN_CONFIG, SISTER_LINKS } from "@/lib/domain-config";
+import {
+  SITE_DOMAIN_CONFIG,
+  SISTER_LINKS,
+  SUMMERLIN_NEIGHBORHOOD_SITES,
+} from "@/lib/domain-config";
 import { getSiteUrl } from "@/lib/site-url";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -33,47 +31,13 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-// Maps pageType → human-readable FAQ section title/subtitle
-const FAQ_SECTION_COPY: Record<string, { title: string; subtitle: string }> = {
-  community: {
-    title: "Community Real Estate FAQ",
-    subtitle: "Common questions from buyers and sellers in this neighborhood",
-  },
-  luxury: {
-    title: "Luxury Las Vegas Real Estate FAQ",
-    subtitle: "What high-end buyers and sellers ask Dr. Jan most",
-  },
-  "55plus": {
-    title: "55+ Community FAQ",
-    subtitle: "Everything active-adult buyers need to know before moving",
-  },
-  search: {
-    title: "Las Vegas Home Search FAQ",
-    subtitle: "Straight answers from a 30-year Las Vegas market expert",
-  },
-  lifestyle: {
-    title: "Moving to Las Vegas FAQ",
-    subtitle: "What relocating buyers ask Dr. Jan most often",
-  },
-  investment: {
-    title: "Las Vegas Investment Property FAQ",
-    subtitle: "Numbers, strategy, and market insight for investors",
-  },
-};
-
 export default async function Home() {
   const config = await getPageDomainConfig();
 
   // ── Domain-aware FAQs ────────────────────────────────────────────────────
   const faqs = getFaqsForDomain(config.pageType, config.domain);
-  const faqCopy =
-    FAQ_SECTION_COPY[config.pageType] ?? FAQ_SECTION_COPY["search"];
-
-  // Personalise the FAQ title with the neighborhood name for community/55+ pages
-  const faqTitle =
-    config.pageType === "community" || config.pageType === "55plus"
-      ? `${config.neighborhood} FAQ`
-      : faqCopy.title;
+  // This site is single-domain (Summerlin), and its FAQs are Summerlin-specific.
+  const faqTitle = `${config.neighborhood} FAQ`;
 
   // ── Schema: RealEstateAgent ──────────────────────────────────────────────
   const organizationSchema = {
@@ -163,39 +127,40 @@ export default async function Home() {
           </div>
         </section>
 
-        {/* Value Proposition */}
+        {/* Summerlin at a glance (sourced facts, not a shared template) */}
         <section className="py-16 md:py-20 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center mb-12">
               <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
-                Why Work With Dr. Jan Duffy?
+                Summerlin at a Glance
               </h2>
               <p className="text-lg text-slate-600">
-                Berkshire Hathaway HomeServices Nevada Properties — the most
-                trusted name in Las Vegas real estate.
+                Summerlin is a 22,500-acre master-planned community on the western
+                edge of the Las Vegas Valley, at the base of Red Rock Canyon. Building
+                began in 1990, and about 132,000 people live here today.
               </p>
             </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
               {[
                 {
-                  icon: Shield,
-                  title: "Trusted Brand",
-                  desc: "Backed by Warren Buffett's Berkshire Hathaway — unmatched integrity",
+                  icon: Trees,
+                  title: "300+ Parks",
+                  desc: "Each village is built around a community park. Council Park at Grand Park (21 acres) opened in December 2025.",
                 },
                 {
-                  icon: Users,
-                  title: "50K+ Network",
-                  desc: "Global referral network for seamless moves to or from any market",
+                  icon: MapPin,
+                  title: "200+ Miles of Trails",
+                  desc: "Paved and natural trails link the villages, and Summerlin has 10 golf courses.",
                 },
                 {
-                  icon: TrendingUp,
-                  title: "$127M+ Sold",
-                  desc: "Proven results across every Las Vegas neighborhood since 2008",
+                  icon: Mountain,
+                  title: "Red Rock Canyon Next Door",
+                  desc: "Nearly 200,000 protected acres, with the 13-mile Scenic Drive minutes from western Summerlin.",
                 },
                 {
-                  icon: HomeIcon,
-                  title: "Full Service",
-                  desc: "Buying, selling, 55+, luxury, investment — one expert handles it all",
+                  icon: Building2,
+                  title: "Downtown Summerlin",
+                  desc: "A 400-acre walkable center with shops, dining, City National Arena and Las Vegas Ballpark.",
                 },
               ].map(({ icon: Icon, title, desc }) => (
                 <div key={title} className="text-center p-6">
@@ -207,36 +172,50 @@ export default async function Home() {
                 </div>
               ))}
             </div>
+            <p className="text-center text-xs text-slate-500 mt-8">
+              Sources: Summerlin.com (2026) and Howard Hughes Holdings&apos; 2025
+              annual report.
+            </p>
           </div>
         </section>
 
-        {/* Market Stats */}
+        {/* Market Stats: Summerlin ZIP codes, with the valley figure for context */}
         <section className="py-16 bg-slate-900 text-white">
           <div className="container mx-auto px-4">
             <div className="text-center mb-10">
               <h2 className="text-3xl font-bold mb-3">
-                {config.neighborhood} Real Estate Market
+                Summerlin Home Sales by ZIP Code, November 2026
               </h2>
-              <p className="text-slate-400">Current data — updated regularly</p>
+              <p className="text-slate-400">
+                All home types. One month of sales, so a few big sales can move a
+                median a lot.
+              </p>
             </div>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-5xl mx-auto">
               {[
-                { value: "$450K", label: "Median Price", sub: "+4.2% YoY" },
-                { value: "28", label: "Avg Days on Market", sub: "" },
-                { value: "4,850", label: "Active Listings", sub: "" },
-                { value: "2.1", label: "Months Inventory", sub: "" },
-              ].map(({ value, label, sub }) => (
-                <div key={label} className="text-center">
-                  <div className="text-4xl font-bold text-blue-400 mb-1">
-                    {value}
+                { zip: "89134", area: "Summerlin North", median: "$444,944", sold: 38, days: 45 },
+                { zip: "89135", area: "Summerlin South", median: "$1,000,000", sold: 35, days: 45 },
+                { zip: "89138", area: "Summerlin West", median: "$730,000", sold: 43, days: 42 },
+                { zip: "89144", area: "Central Summerlin", median: "$785,000", sold: 11, days: 47 },
+              ].map(({ zip, area, median, sold, days }) => (
+                <div key={zip} className="text-center">
+                  <div className="text-slate-300 text-sm mb-1">
+                    {zip} · {area}
                   </div>
-                  <div className="text-slate-300 text-sm">{label}</div>
-                  {sub && (
-                    <div className="text-green-400 text-xs mt-1">{sub}</div>
-                  )}
+                  <div className="text-3xl font-bold text-blue-400 mb-1">{median}</div>
+                  <div className="text-slate-400 text-xs">median sale price</div>
+                  <div className="text-slate-300 text-xs mt-2">
+                    {sold} homes sold · {days} days on market (median)
+                  </div>
                 </div>
               ))}
             </div>
+            <p className="text-center text-xs text-slate-400 mt-8 max-w-3xl mx-auto">
+              Source: Rechat market data, November 2026. For the whole Las Vegas
+              Valley the same month, Las Vegas REALTORS® reported a $476,000 median
+              house price, down 2.7% from a year earlier, with about seven months
+              of supply.
+            </p>
             <div className="text-center mt-8">
               <Link
                 href="/market-report"
@@ -253,17 +232,41 @@ export default async function Home() {
         <ReviewsSection />
 
         {/* Domain-Aware FAQ with FAQPage schema already injected above */}
-        <FAQSection faqs={faqs} title={faqTitle} subtitle={faqCopy.subtitle} />
+        <FAQSection
+          faqs={faqs}
+          title={faqTitle}
+          subtitle="Straight answers about living and buying in Summerlin"
+        />
 
-        <section className="py-12 bg-white border-t border-slate-200">
-          <div className="container mx-auto px-4 text-center max-w-2xl">
-            <h2 className="text-2xl font-bold text-slate-900 mb-4">
-              More Summerlin home searches
+        <section className="py-16 bg-white border-t border-slate-200">
+          <div className="container mx-auto px-4 max-w-5xl">
+            <h2 className="text-3xl font-bold text-slate-900 mb-3 text-center">
+              Summerlin, Neighborhood by Neighborhood
             </h2>
-            <ul className="space-y-2 text-blue-700">
+            <p className="text-slate-600 text-center mb-10 max-w-3xl mx-auto">
+              Summerlin homes sit in ZIP codes 89134, 89135, 89138 and 89144, plus
+              parts of 89128, 89145 and 89148. The master plan&apos;s boundary, not the
+              ZIP code, decides whether a home is in Summerlin, so I check every
+              address. These neighborhoods each have their own guide:
+            </p>
+            <ul className="grid sm:grid-cols-2 gap-4">
+              {SUMMERLIN_NEIGHBORHOOD_SITES.map((n) => (
+                <li
+                  key={n.href}
+                  className="border border-slate-200 rounded-lg p-5 hover:shadow-md transition-shadow"
+                >
+                  <a href={n.href} className="font-semibold text-blue-700 underline hover:text-blue-900">
+                    {n.label}
+                  </a>
+                  <p className="text-slate-600 text-sm mt-1">{n.note}</p>
+                </li>
+              ))}
               {SISTER_LINKS.map((link) => (
-                <li key={link.href}>
-                  <a href={link.href} className="underline hover:text-blue-900">
+                <li
+                  key={link.href}
+                  className="border border-slate-200 rounded-lg p-5 hover:shadow-md transition-shadow"
+                >
+                  <a href={link.href} className="font-semibold text-blue-700 underline hover:text-blue-900">
                     {link.label}
                   </a>
                 </li>

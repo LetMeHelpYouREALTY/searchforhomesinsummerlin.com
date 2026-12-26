@@ -1,41 +1,68 @@
 import Navbar from "@/components/layouts/Navbar";
 import Footer from "@/components/layouts/Footer";
 import RealScoutListings from "@/components/realscout/RealScoutListings";
-import Link from "next/link";
-import { TrendingUp, TrendingDown, Home, Calendar, DollarSign, BarChart, Phone } from "lucide-react";
+import { Home, DollarSign, Phone } from "lucide-react";
 import type { Metadata } from "next";
+
+// Figures come from the Las Vegas REALTORS® November 2026 report (released
+// Dec. 8, 2026). They are valley-wide, not Summerlin only. Update them each
+// month from LVR's release and keep the source line with them.
+const SOURCE_URL =
+  "https://members.lasvegasrealtor.com/statistics/pdf/2026-11-GLVAR-Article.pdf";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://searchforhomesinsummerlin.com/market-report" },
   openGraph: { url: "https://searchforhomesinsummerlin.com/market-report" },
-  title: "Las Vegas Real Estate Market Report January 2026 | Dr. Jan Duffy",
+  title: "Las Vegas Market Report, November 2026 | Summerlin Homes | Dr. Jan Duffy",
   description:
-    "Get the latest Las Vegas real estate market statistics for January 2026. Median prices, days on market, inventory levels, and expert analysis from Berkshire Hathaway HomeServices Nevada Properties.",
+    "November 2026 Las Vegas Valley home prices, supply and sales from Las Vegas REALTORS, and what they mean for buyers and sellers in Summerlin.",
   keywords: [
-    "Las Vegas real estate market",
-    "Las Vegas home prices 2026",
-    "Henderson real estate market",
-    "Nevada housing market",
-    "Berkshire Hathaway market report",
+    "Las Vegas real estate market November 2026",
+    "Summerlin home prices",
+    "Las Vegas median home price",
+    "Summerlin market report",
   ],
 };
 
-// Report Schema
 const reportSchema = {
   "@context": "https://schema.org",
   "@type": "Report",
-  name: "Las Vegas Real Estate Market Report - January 2026",
+  name: "Las Vegas Valley Real Estate Market, November 2026",
   author: {
     "@type": "RealEstateAgent",
     name: "Dr. Jan Duffy",
     worksFor: "Berkshire Hathaway HomeServices Nevada Properties",
   },
-  datePublished: "2026-01-23",
-  about: {
-    "@type": "Place",
-    name: "Las Vegas, Nevada",
-  },
+  datePublished: "2026-12-26",
+  isBasedOn: SOURCE_URL,
+  about: { "@type": "Place", name: "Las Vegas Valley, Nevada" },
 };
+
+const STATS = [
+  { value: "$476,000", label: "Median house price", note: "Down 2.7% from November 2025" },
+  { value: "$263,500", label: "Median condo or townhome", note: "Down 13.3% from November 2025" },
+  { value: "7,753", label: "Houses for sale without offers", note: "Up 10.2% from a year ago" },
+  { value: "About 7", label: "Months of supply", note: "Up from 5 months a year ago" },
+];
+
+const FAQS = [
+  {
+    q: "Are Las Vegas home prices going down?",
+    a: "Slightly. The November 2026 median house price was $476,000, down 2.7% from a year earlier and below the record $490,000 set in May and June 2026. Condos and townhomes fell more, to $263,500, down 13.3%.",
+  },
+  {
+    q: "Is this a buyer's or seller's market?",
+    a: "It is leaning toward buyers. At November's sales pace the valley had nearly seven months of supply, up from five a year ago. About six months is usually called balanced, so buyers have more homes to choose from and more room to negotiate.",
+  },
+  {
+    q: "How fast are homes selling?",
+    a: "In November, 69.2% of houses and 59.8% of condos and townhomes that sold went under contract and closed within 60 days. Homes that are priced right still sell; overpriced homes sit longer.",
+  },
+  {
+    q: "How is Summerlin different from these valley numbers?",
+    a: "Summerlin prices vary a lot by village and home type, from attached homes to custom homes in The Ridges. These figures cover the whole valley, so ask Dr. Jan for recent Summerlin sales in your village and price range.",
+  },
+];
 
 export default function MarketReportPage() {
   return (
@@ -47,166 +74,93 @@ export default function MarketReportPage() {
       <Navbar />
       <main className="pt-24 pb-16">
         <div className="container mx-auto px-4">
-          {/* Hero Section */}
           <div className="max-w-4xl mx-auto text-center mb-16">
-            <div className="inline-block bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-semibold mb-6">
-              Berkshire Hathaway HomeServices Market Intelligence
-            </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
-              Las Vegas Real Estate Market Report
+              Las Vegas Valley Market Report
             </h1>
             <p className="text-xl text-slate-600">
-              January 2026 | Expert analysis from{" "}
-              <strong>Berkshire Hathaway HomeServices Nevada Properties</strong>
+              November 2026, with what it means for Summerlin buyers and sellers
             </p>
           </div>
 
-          {/* Key Stats Overview */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Las Vegas Market Snapshot | January 2026
+              Las Vegas Valley, November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
-              <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">$450,000</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
-                <div className="flex items-center justify-center mt-1 text-green-400 text-sm">
-                  <TrendingUp className="h-4 w-4 mr-1" />
-                  +4.2% YoY
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">28</div>
-                <div className="text-slate-300 text-sm">Days on Market</div>
-                <div className="flex items-center justify-center mt-1 text-green-400 text-sm">
-                  <TrendingDown className="h-4 w-4 mr-1" />
-                  -3 days
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">4,850</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
-                <div className="flex items-center justify-center mt-1 text-yellow-400 text-sm">
-                  +12% YoY
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">2.1</div>
-                <div className="text-slate-300 text-sm">Months Inventory</div>
-                <div className="flex items-center justify-center mt-1 text-slate-400 text-sm">
-                  Seller's Market
-                </div>
-              </div>
-            </div>
-          </section>
-
-          {/* Area Breakdown */}
-          <section className="mb-16 max-w-6xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Market Data by Area
-            </h2>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {[
-                {
-                  area: "Las Vegas (Overall)",
-                  median: "$450,000",
-                  change: "+4.2%",
-                  dom: 28,
-                  trend: "up",
-                },
-                {
-                  area: "Henderson",
-                  median: "$485,000",
-                  change: "+5.1%",
-                  dom: 24,
-                  trend: "up",
-                },
-                {
-                  area: "Summerlin",
-                  median: "$625,000",
-                  change: "+6.8%",
-                  dom: 22,
-                  trend: "up",
-                },
-                {
-                  area: "North Las Vegas",
-                  median: "$385,000",
-                  change: "+3.2%",
-                  dom: 32,
-                  trend: "up",
-                },
-                {
-                  area: "Southern Highlands",
-                  median: "$750,000",
-                  change: "+7.2%",
-                  dom: 35,
-                  trend: "up",
-                },
-                {
-                  area: "Luxury ($1M+)",
-                  median: "$1,200,000",
-                  change: "+8.5%",
-                  dom: 45,
-                  trend: "up",
-                },
-              ].map((item) => (
-                <div
-                  key={item.area}
-                  className="bg-white border border-slate-200 rounded-lg p-6 hover:shadow-lg transition-shadow"
-                >
-                  <h3 className="font-bold text-lg text-slate-900 mb-4">{item.area}</h3>
-                  <div className="space-y-3">
-                    <div className="flex justify-between">
-                      <span className="text-slate-600">Median Price</span>
-                      <span className="font-semibold text-slate-900">{item.median}</span>
-                    </div>
-                    <div className="flex justify-between">
-                      <span className="text-slate-600">YoY Change</span>
-                      <span
-                        className={`font-semibold ${item.trend === "up" ? "text-green-600" : "text-red-600"}`}
-                      >
-                        {item.change}
-                      </span>
-                    </div>
-                    <div className="flex justify-between">
-                      <span className="text-slate-600">Days on Market</span>
-                      <span className="font-semibold text-slate-900">{item.dom} days</span>
-                    </div>
-                  </div>
+              {STATS.map((s) => (
+                <div key={s.label} className="text-center">
+                  <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">{s.value}</div>
+                  <div className="text-slate-300 text-sm">{s.label}</div>
+                  <div className="text-slate-400 text-xs mt-1">{s.note}</div>
                 </div>
               ))}
             </div>
+            <p className="text-center text-xs text-slate-400 mt-8">
+              Source:{" "}
+              <a href={SOURCE_URL} className="underline" rel="noopener">
+                Las Vegas REALTORS®, November 2026 report
+              </a>{" "}
+              (released Dec. 8, 2026). Existing homes sold through the MLS across
+              Southern Nevada. 1,602 homes, condos and townhomes sold in November;
+              26.7% were cash sales.
+            </p>
           </section>
 
-          {/* Expert Analysis */}
+          <section className="mb-16 max-w-5xl mx-auto">
+            <h2 className="text-3xl font-bold text-slate-900 mb-3 text-center">
+              Summerlin by ZIP Code, November 2026
+            </h2>
+            <p className="text-center text-slate-600 mb-8">
+              All home types. One month of sales, so small ZIP codes can swing.
+            </p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left border border-slate-200 rounded-lg">
+                <thead className="bg-slate-50 text-slate-700 text-sm">
+                  <tr>
+                    <th className="p-3">ZIP code</th>
+                    <th className="p-3">Median sale price</th>
+                    <th className="p-3">Homes sold</th>
+                    <th className="p-3">Median days on market</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-700">
+                  {[
+                    ["89134 (Summerlin North)", "$444,944", "38", "45"],
+                    ["89135 (Summerlin South)", "$1,000,000", "35", "45"],
+                    ["89138 (Summerlin West)", "$730,000", "43", "42"],
+                    ["89144 (Central Summerlin)", "$785,000", "11", "47"],
+                  ].map(([zip, median, sold, days]) => (
+                    <tr key={zip} className="border-t border-slate-200">
+                      <td className="p-3 font-semibold">{zip}</td>
+                      <td className="p-3">{median}</td>
+                      <td className="p-3">{sold}</td>
+                      <td className="p-3">{days}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-xs text-slate-500 mt-3">
+              Source: Rechat market data, November 2026. Summerlin&apos;s boundary
+              does not match these ZIP codes exactly.
+            </p>
+          </section>
+
           <section className="mb-16 max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Expert Market Analysis
+              What It Means in Summerlin
             </h2>
-            <div className="bg-slate-50 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-6">
-                "The Las Vegas market remains strong heading into 2026. We're seeing continued
-                demand from California relocators and remote workers, but the days of 20 offers on
-                every listing are behind us. Buyers finally have some negotiating power, while
-                sellers are still achieving solid appreciation. It's a balanced market that rewards
-                proper pricing and preparation."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, Berkshire Hathaway HomeServices Nevada Properties
-              </cite>
-            </div>
-
-            <div className="mt-8 grid md:grid-cols-2 gap-6">
+            <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-4 flex items-center">
                   <Home className="h-5 w-5 text-blue-600 mr-2" />
                   For Buyers
                 </h3>
                 <ul className="space-y-2 text-slate-600">
-                  <li>• More inventory = more choices</li>
-                  <li>• Negotiating power is returning</li>
-                  <li>• Interest rates stabilizing around 6.5%</li>
-                  <li>• New construction offering incentives</li>
+                  <li>• More houses to choose from: listings without offers are up 10.2% from a year ago.</li>
+                  <li>• More room to negotiate on price, repairs and closing costs.</li>
+                  <li>• Compare resales with new construction in Summerlin&apos;s newer areas.</li>
                 </ul>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -215,79 +169,21 @@ export default function MarketReportPage() {
                   For Sellers
                 </h3>
                 <ul className="space-y-2 text-slate-600">
-                  <li>• Still a seller's market (2.1 months inventory)</li>
-                  <li>• Proper pricing is crucial</li>
-                  <li>• 4.2% appreciation in past year</li>
-                  <li>• Well-priced homes sell in under 30 days</li>
+                  <li>• Price from recent sales in your own village, not last spring&apos;s peak.</li>
+                  <li>• Buyers have choices, so condition and photos matter more.</li>
+                  <li>• Plan for the slower winter and holiday months.</li>
                 </ul>
               </div>
             </div>
           </section>
 
-          {/* Market Trends */}
-          <section className="mb-16 max-w-5xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Key Market Trends to Watch
-            </h2>
-            <div className="grid md:grid-cols-3 gap-8">
-              <div className="text-center">
-                <div className="bg-blue-100 rounded-full p-4 w-16 h-16 mx-auto mb-4 flex items-center justify-center">
-                  <TrendingUp className="h-8 w-8 text-blue-600" />
-                </div>
-                <h3 className="font-bold text-lg mb-2">California Migration</h3>
-                <p className="text-slate-600 text-sm">
-                  Continued influx of California buyers seeking affordability and no state income
-                  tax. Summerlin and Henderson remain top destinations.
-                </p>
-              </div>
-              <div className="text-center">
-                <div className="bg-blue-100 rounded-full p-4 w-16 h-16 mx-auto mb-4 flex items-center justify-center">
-                  <Home className="h-8 w-8 text-blue-600" />
-                </div>
-                <h3 className="font-bold text-lg mb-2">New Construction</h3>
-                <p className="text-slate-600 text-sm">
-                  Builders offering significant incentives including rate buydowns, closing cost
-                  credits, and upgrades. Great time for new home buyers.
-                </p>
-              </div>
-              <div className="text-center">
-                <div className="bg-blue-100 rounded-full p-4 w-16 h-16 mx-auto mb-4 flex items-center justify-center">
-                  <BarChart className="h-8 w-8 text-blue-600" />
-                </div>
-                <h3 className="font-bold text-lg mb-2">Luxury Strength</h3>
-                <p className="text-slate-600 text-sm">
-                  The $1M+ segment showing strongest appreciation at 8.5% YoY. The Ridges and
-                  Southern Highlands leading the luxury market.
-                </p>
-              </div>
-            </div>
-          </section>
-
-          {/* FAQ */}
           <section className="mb-16 max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Market Questions We're Hearing
+              Market Questions We&apos;re Hearing
             </h2>
             <div className="space-y-4">
-              {[
-                {
-                  q: "Is now a good time to buy in Las Vegas?",
-                  a: "Yes. With more inventory, returning negotiating power, and stable interest rates, buyers have more options than they've had in years. Well-priced homes are still moving quickly, but you won't face the bidding wars of 2021-2022.",
-                },
-                {
-                  q: "Should I wait for prices to drop?",
-                  a: "Las Vegas prices have historically been resilient. Current appreciation of 4.2% YoY, strong job growth, and continued California migration suggest prices will remain stable or continue gradual increases. Waiting typically costs more than potential savings.",
-                },
-                {
-                  q: "Is this a buyer's or seller's market?",
-                  a: "With 2.1 months of inventory, Las Vegas is technically still a seller's market (6 months is balanced). However, buyers have more leverage than they've had since 2019. It's a balanced environment that rewards proper pricing.",
-                },
-                {
-                  q: "What's happening with interest rates?",
-                  a: "Rates have stabilized around 6.5% for conventional loans. Many buyers are using builder incentives or rate buydowns to achieve effective rates in the low 5% range. VA and FHA options remain competitive.",
-                },
-              ].map((faq, index) => (
-                <div key={index} className="bg-slate-50 rounded-lg p-6">
+              {FAQS.map((faq) => (
+                <div key={faq.q} className="bg-slate-50 rounded-lg p-6">
                   <h3 className="font-bold text-slate-900 mb-2">{faq.q}</h3>
                   <p className="text-slate-600">{faq.a}</p>
                 </div>
@@ -295,14 +191,13 @@ export default function MarketReportPage() {
             </div>
           </section>
 
-          {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Get Personalized Market Insights
+              Get Summerlin Sales for Your Village
             </h2>
             <p className="text-xl text-blue-100 mb-8">
-              Want to know what these numbers mean for your specific neighborhood or situation? Dr.
-              Jan Duffy provides free market consultations.
+              Want to know what these numbers mean for your home or your search? Dr.
+              Jan Duffy will pull recent Summerlin sales for you.
             </p>
             <a
               href="tel:+17025001955"
@@ -317,8 +212,9 @@ export default function MarketReportPage() {
           </section>
         </div>
 
-        {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">
+          Last updated: December 26, 2026 (November 2026 data)
+        </div>
       </main>
       <RealScoutListings />
       <Footer />

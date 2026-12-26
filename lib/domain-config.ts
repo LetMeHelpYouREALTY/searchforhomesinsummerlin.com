@@ -65,6 +65,57 @@ export const SISTER_LINKS: ReadonlyArray<{ href: string; label: string }> = [
   { href: "https://westsummerlinhomes.com", label: "moving to West Summerlin" },
 ];
 
+/**
+ * Summerlin neighborhoods that have their own guide in Dr. Jan's network.
+ * Notes hold only facts with a public source (summerlin.com history, 2026).
+ */
+export const SUMMERLIN_NEIGHBORHOOD_SITES: ReadonlyArray<{
+  href: string;
+  label: string;
+  note: string;
+}> = [
+  {
+    href: "https://grandparkvillagehomes.com",
+    label: "Grand Park Village",
+    note: "Council Park (21 acres, sports fields) opened in December 2025, along with Terrace Park and its pickleball courts.",
+  },
+  {
+    href: "https://kestrelvillage.com",
+    label: "Kestrel",
+    note: "Bluebird Park opened in April 2026, and The Hub in Kestrel Commons has a bike challenge track.",
+  },
+  {
+    href: "https://reverencesummerlinhomes.com",
+    label: "Reverence",
+    note: "Homes and resales in the Reverence neighborhood.",
+  },
+  {
+    href: "https://thevistassummerlin.com",
+    label: "The Vistas",
+    note: "Homes and resales in The Vistas village.",
+  },
+  {
+    href: "https://paseosvillage.com",
+    label: "The Paseos",
+    note: "Homes and resales in The Paseos village.",
+  },
+  {
+    href: "https://theridgessummerlinhomes.com",
+    label: "The Ridges",
+    note: "Luxury and custom homes in The Ridges.",
+  },
+  {
+    href: "https://tournamenthillshomes.com",
+    label: "Tournament Hills",
+    note: "Homes in Tournament Hills, beside TPC Summerlin.",
+  },
+  {
+    href: "https://suncitysummerlinhomesforsale.com",
+    label: "Sun City Summerlin (55+)",
+    note: "Resales in Summerlin's age-qualified 55+ community.",
+  },
+];
+
 export function getDomainConfig(_hostname: string): DomainConfig {
   return SITE_DOMAIN_CONFIG;
 }
