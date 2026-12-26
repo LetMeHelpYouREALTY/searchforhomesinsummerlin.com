@@ -42,7 +42,7 @@ const faqSchema = {
       name: "What is the luxury home market like in Las Vegas?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Las Vegas luxury ($1M+) has appreciated 161% since 2015, making it #4 nationally for luxury growth. The December 2025 luxury median is $1.45M. Cash buyers represent approximately 60% of luxury transactions.",
+        text: "In ZIP 89135, which includes The Ridges, the median sale price was $1,000,000 in November 2026, with 35 homes sold (Source: Rechat market data, November 2026). Valley-wide, 26.7% of November 2026 buyers paid cash (Las Vegas REALTORS®).",
       },
     },
     {
@@ -113,25 +113,24 @@ export default function LuxuryHomesPage() {
             </h2>
             <div className="grid md:grid-cols-4 gap-6 mb-8">
               <div className="text-center">
-                <div className="text-4xl font-bold text-amber-400 mb-2">+161%</div>
-                <div className="text-slate-300 text-sm">Appreciation Since 2015</div>
+                <div className="text-4xl font-bold text-amber-400 mb-2">$1,000,000</div>
+                <div className="text-slate-300 text-sm">ZIP 89135 Median Sale Price</div>
               </div>
               <div className="text-center">
-                <div className="text-4xl font-bold text-amber-400 mb-2">#4</div>
-                <div className="text-slate-300 text-sm">National Luxury Growth</div>
+                <div className="text-4xl font-bold text-amber-400 mb-2">35</div>
+                <div className="text-slate-300 text-sm">ZIP 89135 Homes Sold</div>
               </div>
               <div className="text-center">
-                <div className="text-4xl font-bold text-amber-400 mb-2">$1.45M</div>
-                <div className="text-slate-300 text-sm">Luxury Median (Dec 2025)</div>
+                <div className="text-4xl font-bold text-amber-400 mb-2">45 Days</div>
+                <div className="text-slate-300 text-sm">ZIP 89135 Median Days on Market</div>
               </div>
               <div className="text-center">
-                <div className="text-4xl font-bold text-amber-400 mb-2">60%</div>
-                <div className="text-slate-300 text-sm">Cash Transactions</div>
+                <div className="text-4xl font-bold text-amber-400 mb-2">26.7%</div>
+                <div className="text-slate-300 text-sm">Valley Buyers Paying Cash</div>
               </div>
             </div>
             <p className="text-center text-slate-300">
-              Las Vegas luxury real estate continues to outperform national averages, driven by
-              California migration, favorable tax environment, and world-class amenities.
+              ZIP 89135 includes The Ridges and much of Summerlin South (Source: Rechat market data, November 2026). Cash share: Las Vegas Valley, November 2026 · Source: Las Vegas REALTORS®.
             </p>
           </section>
 
@@ -411,7 +410,7 @@ export default function LuxuryHomesPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />

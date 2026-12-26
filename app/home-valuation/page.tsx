@@ -144,23 +144,24 @@ export default function HomeValuationPage() {
 
               {/* Market Stats */}
               <div className="bg-blue-50 rounded-lg p-8">
-                <h3 className="font-bold text-slate-900 mb-4">Las Vegas Market | January 2026</h3>
+                <h3 className="font-bold text-slate-900 mb-4">Las Vegas Valley, November 2026</h3>
+                <p className="text-xs text-slate-500 mb-4">Source: Las Vegas REALTORS®</p>
                 <div className="grid grid-cols-2 gap-4">
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-blue-600">$450K</div>
-                    <div className="text-sm text-slate-600">Median Home Price</div>
+                    <div className="text-2xl font-bold text-blue-600">$476,000</div>
+                    <div className="text-sm text-slate-600">Median Single-Family Price</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-green-600">+4.2%</div>
-                    <div className="text-sm text-slate-600">YoY Appreciation</div>
+                    <div className="text-2xl font-bold text-green-600">Down 2.7%</div>
+                    <div className="text-sm text-slate-600">Median Price vs. a Year Earlier</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-blue-600">28 Days</div>
-                    <div className="text-sm text-slate-600">Avg. Days on Market</div>
+                    <div className="text-2xl font-bold text-blue-600">69.2%</div>
+                    <div className="text-sm text-slate-600">Homes Sold Within 60 Days</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-blue-600">2.1 Mo</div>
-                    <div className="text-sm text-slate-600">Inventory</div>
+                    <div className="text-2xl font-bold text-blue-600">Nearly 7</div>
+                    <div className="text-sm text-slate-600">Months of Supply</div>
                   </div>
                 </div>
               </div>
@@ -307,8 +308,9 @@ export default function HomeValuationPage() {
                 <DollarSign className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="font-bold text-slate-900 mb-2">Market Conditions</h3>
                 <p className="text-slate-600 text-sm">
-                  Interest rates, inventory levels, and seasonal demand fluctuate. January 2026
-                  shows 2.1 months inventory—still a seller's market but more balanced than 2021-2022.
+                  Interest rates, inventory levels, and seasonal demand fluctuate. In November 2026
+                  the Las Vegas Valley had nearly a 7-month supply of homes, up from five months a
+                  year earlier (Source: Las Vegas REALTORS®).
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 shadow-sm">
@@ -333,39 +335,63 @@ export default function HomeValuationPage() {
           {/* Neighborhood Values */}
           <section className="max-w-5xl mx-auto mb-16">
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Las Vegas Neighborhood Home Values | January 2026
+              Home sales by area, November 2026
             </h2>
             <div className="overflow-x-auto">
               <table className="w-full bg-white border border-slate-200 rounded-lg">
                 <thead className="bg-slate-50">
                   <tr>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Neighborhood</th>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Median Price</th>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">YoY Change</th>
-                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Avg $/SqFt</th>
+                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Area</th>
+                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Median Sale Price</th>
+                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Price per Sq Ft</th>
+                    <th className="px-6 py-3 text-left text-sm font-semibold text-slate-900">Homes Sold</th>
                   </tr>
                 </thead>
                 <tbody>
-                  {[
-                    { area: "Summerlin", price: "$625,000", change: "+6.8%", sqft: "$285" },
-                    { area: "Henderson", price: "$485,000", change: "+5.1%", sqft: "$245" },
-                    { area: "Green Valley", price: "$520,000", change: "+4.5%", sqft: "$255" },
-                    { area: "Southern Highlands", price: "$750,000", change: "+5.5%", sqft: "$295" },
-                    { area: "North Las Vegas", price: "$385,000", change: "+3.2%", sqft: "$210" },
-                    { area: "Centennial Hills", price: "$495,000", change: "+4.8%", sqft: "$240" },
-                  ].map((row, index) => (
-                    <tr key={row.area} className={index % 2 === 0 ? "bg-white" : "bg-slate-50"}>
-                      <td className="px-6 py-4 font-medium text-slate-900">{row.area}</td>
-                      <td className="px-6 py-4 text-slate-700">{row.price}</td>
-                      <td className="px-6 py-4 text-green-600 font-medium">{row.change}</td>
-                      <td className="px-6 py-4 text-slate-700">{row.sqft}</td>
-                    </tr>
-                  ))}
+                  <tr className="bg-white">
+                    <td className="px-6 py-4 font-medium text-slate-900">ZIP 89135 (Summerlin South)</td>
+                    <td className="px-6 py-4 text-slate-700">$1,000,000</td>
+                    <td className="px-6 py-4 text-slate-700">$387</td>
+                    <td className="px-6 py-4 text-slate-700">35</td>
+                  </tr>
+                  <tr className="bg-slate-50">
+                    <td className="px-6 py-4 font-medium text-slate-900">City of Henderson</td>
+                    <td className="px-6 py-4 text-slate-700">$472,375</td>
+                    <td className="px-6 py-4 text-slate-700">$257</td>
+                    <td className="px-6 py-4 text-slate-700">238</td>
+                  </tr>
+                  <tr className="bg-white">
+                    <td className="px-6 py-4 font-medium text-slate-900">ZIP 89014 (Green Valley)</td>
+                    <td className="px-6 py-4 text-slate-700">$400,000</td>
+                    <td className="px-6 py-4 text-slate-700">$232</td>
+                    <td className="px-6 py-4 text-slate-700">27</td>
+                  </tr>
+                  <tr className="bg-slate-50">
+                    <td className="px-6 py-4 font-medium text-slate-900">ZIP 89141 (Southern Highlands)</td>
+                    <td className="px-6 py-4 text-slate-700">$497,450</td>
+                    <td className="px-6 py-4 text-slate-700">$227</td>
+                    <td className="px-6 py-4 text-slate-700">26</td>
+                  </tr>
+                  <tr className="bg-white">
+                    <td className="px-6 py-4 font-medium text-slate-900">City of North Las Vegas</td>
+                    <td className="px-6 py-4 text-slate-700">$408,000</td>
+                    <td className="px-6 py-4 text-slate-700">$217</td>
+                    <td className="px-6 py-4 text-slate-700">133</td>
+                  </tr>
+                  <tr className="bg-slate-50">
+                    <td className="px-6 py-4 font-medium text-slate-900">ZIP 89149 (Centennial Hills)</td>
+                    <td className="px-6 py-4 text-slate-700">$564,888</td>
+                    <td className="px-6 py-4 text-slate-700">$249</td>
+                    <td className="px-6 py-4 text-slate-700">37</td>
+                  </tr>
                 </tbody>
               </table>
             </div>
             <p className="text-center text-slate-500 text-sm mt-4">
-              Values represent single-family homes. Your specific home may vary based on features and condition.
+              Source: Rechat market data, November 2026. Figures cover all homes sold in each area (houses, condos
+              and townhomes). ZIP codes do not match neighborhood lines exactly,
+              and your home&apos;s value depends on its own size, features and
+              condition.
             </p>
           </section>
 
@@ -489,7 +515,7 @@ export default function HomeValuationPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />

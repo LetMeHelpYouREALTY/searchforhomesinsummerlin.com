@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: { url: "https://searchforhomesinsummerlin.com/neighborhoods/henderson" },
   title: "Henderson | Nevada Real Estate | Dr. Jan Duffy",
   description:
-    "Find Henderson homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in Henderson's master-planned communities. Median price $485K. Call (702) 500-1955.",
+    "Find Henderson homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in Henderson's master-planned communities. Call (702) 500-1955.",
   keywords: [
     "Berkshire Hathaway HomeServices Henderson",
     "Henderson homes for sale",
@@ -41,7 +41,7 @@ const faqSchema = {
       name: "What is the current median home price in Henderson?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, Henderson's median home price is $485,000, up 5.1% from last year. Prices range from $350,000 for condos to over $2 million in luxury communities like MacDonald Highlands.",
+        text: "In November 2026, the median sale price in the City of Henderson was $472,375, down 6.5% from a year earlier, with 238 homes sold. Source: Rechat market data, November 2026. Prices vary widely by village, so ask us for recent sales on the streets you want.",
       },
     },
     {
@@ -112,27 +112,37 @@ export default function HendersonPage() {
 
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
-            <h2 className="text-2xl font-bold mb-8 text-center">
-              Henderson Real Estate Market | January 2026
+            <h2 className="text-2xl font-bold mb-2 text-center">
+              Henderson home sales, November 2026
             </h2>
+            <p className="text-slate-400 text-sm text-center mb-8">
+              City of Henderson · Source: Rechat market data, November 2026
+            </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$485,000</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$472,375</div>
+                <div className="text-slate-300 text-sm">Median Sale Price</div>
+                <div className="text-slate-400 text-xs mt-1">Down 6.5% from a year earlier</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">24 Days</div>
-                <div className="text-slate-300 text-sm">Avg. Days on Market</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">238</div>
+                <div className="text-slate-300 text-sm">Homes Sold</div>
+                <div className="text-slate-400 text-xs mt-1">In November 2026</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">1,280</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">2,089</div>
+                <div className="text-slate-300 text-sm">Homes for Sale</div>
+                <div className="text-slate-400 text-xs mt-1">Active listings</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">+5.1%</div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">37 Days</div>
+                <div className="text-slate-300 text-sm">Median Days on Market</div>
+                <div className="text-slate-400 text-xs mt-1">Homes sold in November</div>
               </div>
             </div>
+            <p className="text-slate-300 text-sm text-center max-w-3xl mx-auto mt-8">
+              Prices vary widely by village, so ask us for the numbers for the streets you are considering.
+            </p>
           </section>
 
           {/* Main Content */}
@@ -301,11 +311,7 @@ export default function HendersonPage() {
               </div>
 
               <p className="mt-8">
-                With <strong>1,280 active listings</strong> and homes averaging just <strong>24 days on market</strong>,
-                Henderson's real estate market moves quickly. The median price of <strong>$485,000</strong> offers
-                excellent value compared to similar communities in California, Arizona, or Colorado. First-time
-                buyers find attainable options starting in the $350,000s, while luxury buyers can explore
-                properties exceeding $2 million in guard-gated communities.
+                In November 2026, 238 homes sold in the City of Henderson at a median price of $472,375, down 6.5% from a year earlier, and 2,089 homes were for sale. Source: Rechat market data, November 2026. For the whole Las Vegas Valley, Las Vegas REALTORS® reported a $476,000 single-family median for November 2026, down 2.7% from a year earlier, with nearly a 7-month supply of homes.
               </p>
               <p>
                 Choosing <strong>Berkshire Hathaway HomeServices</strong> for your Henderson home search means
@@ -344,9 +350,7 @@ export default function HendersonPage() {
                   What is the current median home price in Henderson?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, Henderson's median home price is $485,000, up 5.1% from last year.
-                  Prices range from $350,000 for condos to over $2 million in luxury communities like
-                  MacDonald Highlands.
+                  In November 2026, the median sale price in the City of Henderson was $472,375, down 6.5% from a year earlier, with 238 homes sold. Source: Rechat market data, November 2026. Prices vary widely by village, so ask us for recent sales on the streets you want.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -403,7 +407,7 @@ export default function HendersonPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />

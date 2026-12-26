@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: { url: "https://searchforhomesinsummerlin.com/neighborhoods/the-ridges" },
   title: "The Ridges | Las Vegas Luxury Real Estate | Dr. Jan Duffy",
   description:
-    "Find luxury homes in The Ridges with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in Summerlin's most exclusive guard-gated community. Median price $2.5M. Call (702) 500-1955.",
+    "Find luxury homes in The Ridges with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in Summerlin's most exclusive guard-gated community. Call (702) 500-1955.",
   keywords: [
     "Berkshire Hathaway HomeServices The Ridges",
     "The Ridges homes for sale",
@@ -29,7 +29,7 @@ const faqSchema = {
       name: "What is the current median home price in The Ridges?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, The Ridges median home price is $2.5 million. Properties range from $1.5 million for smaller homes to over $15 million for custom estates with Strip and Red Rock views.",
+        text: "The Ridges is inside ZIP 89135, where the median sale price was $1,000,000 in November 2026, with 35 homes sold across the whole ZIP code. Source: Rechat market data, November 2026. Ask us for recent sales inside The Ridges itself.",
       },
     },
     {
@@ -96,27 +96,37 @@ export default function TheRidgesPage() {
 
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
-            <h2 className="text-2xl font-bold mb-8 text-center">
-              The Ridges Luxury Market | January 2026
+            <h2 className="text-2xl font-bold mb-2 text-center">
+              ZIP 89135 home sales, November 2026
             </h2>
+            <p className="text-slate-400 text-sm text-center mb-8">
+              ZIP 89135, which includes The Ridges · Source: Rechat market data, November 2026
+            </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$2.5M</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$1,000,000</div>
+                <div className="text-slate-300 text-sm">Median Sale Price</div>
+                <div className="text-slate-400 text-xs mt-1">Homes sold in November</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">67 Days</div>
-                <div className="text-slate-300 text-sm">Avg. Days on Market</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">35</div>
+                <div className="text-slate-300 text-sm">Homes Sold</div>
+                <div className="text-slate-400 text-xs mt-1">In November 2026</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">42</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">320</div>
+                <div className="text-slate-300 text-sm">Homes for Sale</div>
+                <div className="text-slate-400 text-xs mt-1">Active listings</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">+8.2%</div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">45 Days</div>
+                <div className="text-slate-300 text-sm">Median Days on Market</div>
+                <div className="text-slate-400 text-xs mt-1">Homes sold in November</div>
               </div>
             </div>
+            <p className="text-slate-300 text-sm text-center max-w-3xl mx-auto mt-8">
+              ZIP 89135 covers much of Summerlin South, not just The Ridges. These figures are for the whole ZIP code, so ask us for recent sales inside The Ridges.
+            </p>
           </section>
 
           {/* Main Content */}
@@ -284,12 +294,7 @@ export default function TheRidgesPage() {
               </div>
 
               <p className="mt-8">
-                The current Ridges market shows <strong>42 active listings</strong> with homes averaging
-                <strong> 67 days on market</strong>—longer than the valley average, reflecting the careful
-                consideration luxury buyers give to properties at this level. The median price of
-                <strong> $2.5 million</strong> represents exceptional value compared to comparable
-                communities in California or Hawaii. Properties range from $1.5 million to over $15
-                million for the most spectacular custom estates.
+                In November 2026, 35 homes sold in ZIP 89135, which includes The Ridges and much of Summerlin South, at a median price of $1,000,000, and 320 homes were for sale. Source: Rechat market data, November 2026. For the whole Las Vegas Valley, Las Vegas REALTORS® reported a $476,000 single-family median for November 2026, down 2.7% from a year earlier, with nearly a 7-month supply of homes.
               </p>
               <p>
                 Working with <strong>Berkshire Hathaway HomeServices</strong> in The Ridges means working
@@ -328,9 +333,7 @@ export default function TheRidgesPage() {
                   What is the current median home price in The Ridges?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, The Ridges median home price is $2.5 million. Properties range from
-                  $1.5 million for smaller homes to over $15 million for custom estates with Strip and
-                  Red Rock views.
+                  The Ridges is inside ZIP 89135, where the median sale price was $1,000,000 in November 2026, with 35 homes sold across the whole ZIP code. Source: Rechat market data, November 2026. Ask us for recent sales inside The Ridges itself.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -387,7 +390,7 @@ export default function TheRidgesPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />

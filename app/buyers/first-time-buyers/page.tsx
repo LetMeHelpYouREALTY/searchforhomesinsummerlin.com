@@ -59,7 +59,7 @@ const faqSchema = {
       name: "What neighborhoods are best for first-time buyers in Las Vegas?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Top neighborhoods for first-time buyers include North Las Vegas ($350K-$450K), Mountains Edge ($380K-$480K), and Centennial Hills ($398K median). These areas offer new construction options, nearby public schools, and strong appreciation potential.",
+        text: "Top neighborhoods for first-time buyers include North Las Vegas ($350K-$450K), Mountains Edge ($380K-$480K), and Centennial Hills (ZIP 89149 median $564,888, November 2026, Rechat). These areas offer new construction options, nearby public schools, and strong appreciation potential.",
       },
     },
     {
@@ -352,7 +352,7 @@ export default function FirstTimeBuyersPage() {
                   <li>• After 5 years: $36,000+ equity built</li>
                 </ul>
                 <p className="text-xs text-green-600 mt-3">
-                  *Based on $400K home with 3.5% down, 6.5% rate
+                  *Based on $400K home with 3.5% down, 6.5% example rate (not a current quote)
                 </p>
               </div>
             </div>
@@ -524,7 +524,7 @@ export default function FirstTimeBuyersPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />

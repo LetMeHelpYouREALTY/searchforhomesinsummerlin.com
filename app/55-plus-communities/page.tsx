@@ -83,7 +83,7 @@ const faqSchema = {
       name: "Are 55+ communities a good investment?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, Las Vegas 55+ communities have shown strong appreciation due to limited supply and growing demand from retiring Baby Boomers. Sun City Summerlin homes have appreciated 40%+ over 5 years. The lifestyle amenities also make properties easier to sell.",
+        text: "Las Vegas 55+ communities draw steady interest from retirees, but prices move with the wider market: the Las Vegas Valley single-family median was $476,000 in November 2026, down 2.7% from a year earlier (Las Vegas REALTORS®). The lifestyle amenities also make properties easier to sell.",
       },
     },
     {
@@ -389,14 +389,14 @@ export default function FiftyFiveCommunitiesPage() {
           {/* Quick Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Las Vegas 55+ Market Overview | January 2026
+              Las Vegas 55+ Overview
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-amber-400 mb-1">
                   25,000+
                 </div>
-                <div className="text-slate-300 text-sm">55+ Homes Available</div>
+                <div className="text-slate-300 text-sm">55+ Homes Across These Communities</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-green-400 mb-1">
@@ -410,9 +410,9 @@ export default function FiftyFiveCommunitiesPage() {
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-green-400 mb-1">
-                  +5.8%
+                  Nearly 7
                 </div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-slate-300 text-sm">Months of Supply, Las Vegas Valley, November 2026 (Las Vegas REALTORS®)</div>
               </div>
             </div>
           </section>
@@ -883,7 +883,7 @@ export default function FiftyFiveCommunitiesPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <RealScoutListings />

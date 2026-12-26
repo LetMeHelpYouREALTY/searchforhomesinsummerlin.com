@@ -285,7 +285,7 @@ export default function MarketInsightsPage() {
                 </div>
                 <p className="text-slate-600 text-sm mb-3">
                   Tech corridor growth, safety rankings, and quality of life driving consistent demand.
-                  Expect continued 4-6% appreciation.
+                  Prices move with the wider market.
                 </p>
                 <div className="text-sm text-slate-500">
                   Hot areas: Inspirada, MacDonald Highlands, Green Valley Ranch
@@ -449,7 +449,7 @@ export default function MarketInsightsPage() {
             </div>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />

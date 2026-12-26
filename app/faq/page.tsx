@@ -89,7 +89,7 @@ const faqCategories = [
       },
       {
         q: "How long will it take to sell my home?",
-        a: "Currently, well-priced homes in Las Vegas are selling in an average of 28 days. Luxury homes may take longer (45+ days). Pricing strategy is crucial—overpriced homes can sit for months.",
+        a: "Valley-wide, 69.2% of homes and 59.8% of condos and townhomes sold within 60 days in November 2026 (Las Vegas REALTORS®). Higher-priced homes often take longer. Pricing strategy is crucial—overpriced homes can sit for months.",
       },
       {
         q: "What do I need to do to prepare my home for sale?",
@@ -101,7 +101,7 @@ const faqCategories = [
       },
       {
         q: "Should I wait for prices to go higher?",
-        a: "Current appreciation of 4.2% YoY suggests prices are stable with gradual increases. Timing the market is difficult—most sellers do better by listing when ready rather than waiting. Dr. Jan can provide a personalized market analysis.",
+        a: "In November 2026 the Las Vegas Valley single-family median was $476,000, down 2.7% from a year earlier (Las Vegas REALTORS®). Timing the market is difficult—most sellers do better by listing when ready rather than waiting. Dr. Jan can provide a personalized market analysis.",
       },
     ],
   },
@@ -241,7 +241,7 @@ export default function FAQPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />

@@ -42,39 +42,25 @@ export const officeInfo = {
   phoneTel: "tel:+17025001955",
 };
 
-// Market Statistics (Updated January 2026)
+// Market Statistics (Las Vegas REALTORS®, November 2026)
 export const marketStats = {
-  lastUpdated: "January 2026",
+  lastUpdated: "December 2026",
   lasVegas: {
-    medianPrice: 450000,
-    medianPriceFormatted: "$450,000",
-    yearOverYearChange: "+4.2%",
-    daysOnMarket: 28,
-    activeListings: 4850,
-    closedSales: 2340,
-    inventoryMonths: 2.1,
-  },
-  henderson: {
-    medianPrice: 485000,
-    medianPriceFormatted: "$485,000",
-    yearOverYearChange: "+5.1%",
-    daysOnMarket: 24,
-    activeListings: 1280,
-  },
-  summerlin: {
-    medianPrice: 625000,
-    medianPriceFormatted: "$625,000",
-    yearOverYearChange: "+6.8%",
-    daysOnMarket: 22,
-    luxuryMedian: 1200000,
-    luxuryMedianFormatted: "$1.2M",
-  },
-  luxury: {
-    medianPrice: 1200000,
-    medianPriceFormatted: "$1.2M",
-    activeListings: 890,
-    daysOnMarket: 45,
-    pricePerSqFt: 385,
+    period: "November 2026",
+    source: "Las Vegas REALTORS®",
+    sourceUrl:
+      "https://members.lasvegasrealtor.com/statistics/pdf/2026-11-GLVAR-Article.pdf",
+    medianPrice: 476000,
+    medianPriceFormatted: "$476,000",
+    priceChange: "Down 2.7% from a year ago",
+    condoMedianPriceFormatted: "$263,500",
+    soldWithin60DaysPct: 69.2,
+    singleFamilyForSale: 7753,
+    singleFamilyForSaleChange: "Up 10.2% from a year ago",
+    totalSales: 1602,
+    cashSalesPct: 26.7,
+    monthsSupply: "Nearly 7",
+    monthsSupplyYearAgo: "Five months a year ago",
   },
 };
 
@@ -101,7 +87,6 @@ export const neighborhoods = [
     slug: "summerlin",
     description:
       "Master-planned community with parks, trails, and nearby public schools",
-    medianPrice: "$625,000",
     highlights: ["Red Rock views", "150+ parks", "Nearby public schools", "Golf courses"],
   },
   {
@@ -109,7 +94,6 @@ export const neighborhoods = [
     slug: "henderson",
     description:
       "Nevada's second-largest city with master-planned neighborhoods",
-    medianPrice: "$485,000",
     highlights: [
       "Public crime data online",
       "Nearby public schools",
@@ -121,14 +105,12 @@ export const neighborhoods = [
     name: "Green Valley",
     slug: "green-valley",
     description: "Established Henderson community with mature landscaping",
-    medianPrice: "$520,000",
     highlights: ["Golf courses", "Walking trails", "Shopping", "Parks"],
   },
   {
     name: "The Ridges",
     slug: "the-ridges",
     description: "Ultra-luxury guard-gated community in Summerlin",
-    medianPrice: "$2.5M",
     highlights: [
       "Celebrity homes",
       "Custom estates",
@@ -140,7 +122,6 @@ export const neighborhoods = [
     name: "Southern Highlands",
     slug: "southern-highlands",
     description: "Master-planned luxury community with championship golf",
-    medianPrice: "$750,000",
     highlights: [
       "Golf community",
       "Guard-gated",
@@ -152,7 +133,6 @@ export const neighborhoods = [
     name: "North Las Vegas",
     slug: "north-las-vegas",
     description: "Rapidly growing area with affordable new construction",
-    medianPrice: "$385,000",
     highlights: [
       "New construction",
       "Affordable",
@@ -164,7 +144,6 @@ export const neighborhoods = [
     name: "Skye Canyon",
     slug: "skye-canyon",
     description: "Newer master-planned community in northwest Las Vegas",
-    medianPrice: "$550,000",
     highlights: [
       "New homes",
       "Mountain views",
@@ -176,14 +155,12 @@ export const neighborhoods = [
     name: "Centennial Hills",
     slug: "centennial-hills",
     description: "Northwest Las Vegas community with mountain proximity",
-    medianPrice: "$495,000",
     highlights: ["Mountain access", "Parks", "Shopping"],
   },
   {
     name: "Inspirada",
     slug: "inspirada",
     description: "Henderson master-planned community with resort-style living",
-    medianPrice: "$525,000",
     highlights: [
       "Resort pools",
       "Walking trails",
@@ -195,7 +172,6 @@ export const neighborhoods = [
     name: "Mountains Edge",
     slug: "mountains-edge",
     description: "Southwest Las Vegas master-planned community",
-    medianPrice: "$475,000",
     highlights: [
       "Mountain views",
       "Parks",
@@ -322,7 +298,7 @@ export const commonFAQs = {
     {
       question: "How long will it take to sell my home?",
       answer:
-        "Currently, well-priced homes in Las Vegas are selling in an average of 28 days. Luxury homes may take longer (45+ days). Pricing strategy is crucial—overpriced homes can sit for months.",
+        "Valley-wide, 69.2% of homes and 59.8% of condos and townhomes sold within 60 days in November 2026 (Las Vegas REALTORS®). Higher-priced homes often take longer. Pricing strategy is crucial—overpriced homes can sit for months.",
     },
     {
       question: "What do I need to do to prepare my home for sale?",

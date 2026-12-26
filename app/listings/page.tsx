@@ -73,38 +73,38 @@ const neighborhoods = [
   {
     name: "Summerlin",
     description: "Master-planned community with Red Rock views, nearby public schools, and 150+ parks",
-    medianPrice: "$625,000",
-    daysOnMarket: 22,
+    medianPrice: "$1,000,000 (ZIP 89135)",
+    daysOnMarket: 45,
   },
   {
     name: "Henderson",
     description: "Nevada's second-largest city with master-planned communities and public crime data",
-    medianPrice: "$485,000",
-    daysOnMarket: 24,
+    medianPrice: "$472,375",
+    daysOnMarket: 37,
   },
   {
     name: "Green Valley",
     description: "Established Henderson community with mature landscaping and golf courses",
-    medianPrice: "$520,000",
-    daysOnMarket: 26,
+    medianPrice: "$400,000 (ZIP 89014)",
+    daysOnMarket: 28,
   },
   {
     name: "Southern Highlands",
     description: "Guard-gated luxury community with championship golf and mountain views",
-    medianPrice: "$750,000",
-    daysOnMarket: 32,
+    medianPrice: "$497,450 (ZIP 89141)",
+    daysOnMarket: 46,
   },
   {
     name: "North Las Vegas",
     description: "Affordable new construction and growing infrastructure",
-    medianPrice: "$385,000",
-    daysOnMarket: 18,
+    medianPrice: "$408,000",
+    daysOnMarket: 35,
   },
   {
     name: "Skye Canyon",
     description: "Newer master-planned community with modern amenities and mountain access",
-    medianPrice: "$550,000",
-    daysOnMarket: 20,
+    medianPrice: "$532,000 (ZIP 89166)",
+    daysOnMarket: 44,
   },
 ];
 
@@ -194,7 +194,7 @@ export default function ListingsPage() {
               The Las Vegas real estate market offers exceptional value compared to California and 
               other western states. With no state income tax and housing prices 40-60% lower than 
               coastal cities, your dollar stretches further in Southern Nevada. Here's what you can 
-              expect at different price points in the current January 2026 market.
+              expect at different price points.
             </p>
             <div className="space-y-4">
               {priceRanges.map((price, index) => (
@@ -237,8 +237,8 @@ export default function ListingsPage() {
                   <h3 className="font-bold text-lg text-slate-900 mb-2">{neighborhood.name}</h3>
                   <p className="text-slate-600 text-sm mb-4">{neighborhood.description}</p>
                   <div className="flex justify-between text-sm">
-                    <span className="text-slate-500">Median: <strong className="text-slate-900">{neighborhood.medianPrice}</strong></span>
-                    <span className="text-slate-500">DOM: <strong className="text-slate-900">{neighborhood.daysOnMarket} days</strong></span>
+                    <span className="text-slate-500">Median (Nov 2026): <strong className="text-slate-900">{neighborhood.medianPrice}</strong></span>
+                    <span className="text-slate-500">Days on market: <strong className="text-slate-900">{neighborhood.daysOnMarket}</strong></span>
                   </div>
                 </div>
               ))}
@@ -310,27 +310,26 @@ export default function ListingsPage() {
               Las Vegas Real Estate Market Statistics
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              The Las Vegas housing market remains strong heading into 2026, with steady appreciation 
-              and healthy inventory levels. Understanding current market conditions helps buyers 
-              make informed decisions about timing, pricing, and negotiation strategies. Here's a 
-              snapshot of the current market as of January 2026.
+              Las Vegas Valley, November 2026 · Source: Las Vegas REALTORS®. Nearly a
+              7-month supply of homes, up from five months a year earlier, gives buyers more
+              choice and more room to negotiate.
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">$450K</div>
-                <div className="text-sm text-slate-600">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-600 mb-1">$476,000</div>
+                <div className="text-sm text-slate-600">Median Single-Family Price</div>
               </div>
               <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">28</div>
-                <div className="text-sm text-slate-600">Avg Days on Market</div>
+                <div className="text-3xl font-bold text-blue-600 mb-1">69.2%</div>
+                <div className="text-sm text-slate-600">Homes Sold Within 60 Days</div>
               </div>
               <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">4,850</div>
-                <div className="text-sm text-slate-600">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-600 mb-1">7,753</div>
+                <div className="text-sm text-slate-600">Single-Family Homes Without Offers</div>
               </div>
               <div className="bg-blue-50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">+4.2%</div>
-                <div className="text-sm text-slate-600">Year-Over-Year</div>
+                <div className="text-3xl font-bold text-blue-600 mb-1">Down 2.7%</div>
+                <div className="text-sm text-slate-600">Median Price vs. a Year Earlier</div>
               </div>
             </div>
           </section>
@@ -426,8 +425,7 @@ export default function ListingsPage() {
                   How competitive is the Las Vegas housing market in 2026?
                 </h3>
                 <p className="text-slate-600">
-                  The Las Vegas market is moderately competitive with 2.1 months of inventory—a 
-                  slight seller's market. Well-priced homes in desirable areas like Summerlin and 
+                  In November 2026 the Las Vegas Valley had nearly a 7-month supply of homes, up from five months a year earlier (Las Vegas REALTORS®), which gives buyers more room to negotiate. Well-priced homes in desirable areas like Summerlin and 
                   Henderson often receive multiple offers within the first week. Having a 
                   pre-approval and experienced agent gives you a significant advantage.
                 </p>
@@ -500,7 +498,7 @@ export default function ListingsPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <Footer />
     </>

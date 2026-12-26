@@ -149,31 +149,15 @@ export default function LuxuryHomesPage() {
           {/* Luxury Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-4 text-center">
-              Las Vegas Luxury Market Statistics | January 2026
+              Higher-end sales, November 2026
             </h2>
-            <p className="text-slate-300 text-center max-w-3xl mx-auto mb-8">
-              The Las Vegas luxury market continues to attract affluent buyers from California, 
-              the Midwest, and international markets. Understanding current market conditions 
-              is essential for both buyers and sellers in this segment.
+            <p className="text-slate-300 text-center max-w-3xl mx-auto">
+              In ZIP 89135, which includes The Ridges and much of Summerlin
+              South, the median sale price was $1,000,000 in November 2026, with
+              35 homes sold and 320 for sale. Source: Rechat market data,
+              November 2026. Ask us for recent sales above $1 million in the
+              neighborhoods you are considering.
             </p>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-              <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$1.2M</div>
-                <div className="text-slate-300 text-sm">Median Luxury Price</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">+8.5%</div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold mb-1">890</div>
-                <div className="text-slate-300 text-sm">Active $1M+ Listings</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold mb-1">45 Days</div>
-                <div className="text-slate-300 text-sm">Avg. Days on Market</div>
-              </div>
-            </div>
           </section>
 
           {/* Why BHHS for Luxury */}
@@ -391,7 +375,7 @@ export default function LuxuryHomesPage() {
                 },
                 {
                   q: "How long do luxury homes take to sell in Las Vegas?",
-                  a: "Luxury homes average 45 days on market, longer than the overall market average of 28 days. However, exceptional properties priced correctly can sell quickly, sometimes within weeks. Marketing strategy and pricing are crucial at this level—overpricing can lead to properties sitting for months.",
+                  a: "Higher-priced homes often take longer to sell than the valley as a whole. Valley-wide, 69.2% of homes and 59.8% of condos and townhomes sold within 60 days in November 2026 (Las Vegas REALTORS®). However, exceptional properties priced correctly can sell quickly, sometimes within weeks. Marketing strategy and pricing are crucial at this level—overpricing can lead to properties sitting for months.",
                 },
                 {
                   q: "Can I sell my luxury home privately without public listing?",
@@ -450,7 +434,7 @@ export default function LuxuryHomesPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />

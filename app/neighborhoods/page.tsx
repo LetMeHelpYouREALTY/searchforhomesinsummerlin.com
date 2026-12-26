@@ -24,8 +24,8 @@ const neighborhoods = [
   {
     name: "Summerlin",
     slug: "summerlin",
-    medianPrice: "$625,000",
-    priceChange: "+6.8%",
+    medianPrice: "$444,944–$1,000,000",
+    priceChange: "Median by ZIP 89134, 89135, 89138, 89144, Nov 2026 (Rechat)",
     description: "Premier master-planned community with parks, trails, and nearby public schools",
     highlights: ["150+ Parks", "Nearby Public Schools", "Red Rock Views", "Downtown Summerlin"],
     bestFor: "Families, professionals, outdoor enthusiasts",
@@ -33,8 +33,8 @@ const neighborhoods = [
   {
     name: "Henderson",
     slug: "henderson",
-    medianPrice: "$485,000",
-    priceChange: "+5.1%",
+    medianPrice: "$472,375",
+    priceChange: "City of Henderson median, Nov 2026 (Rechat)",
     description: "Nevada's second-largest city known for parks, schools, and master-planned living",
     highlights: ["Public Crime Maps", "Nearby Public Schools", "Lake Las Vegas", "Green Valley"],
     bestFor: "Families, retirees, commuters",
@@ -42,8 +42,8 @@ const neighborhoods = [
   {
     name: "Green Valley",
     slug: "green-valley",
-    medianPrice: "$520,000",
-    priceChange: "+4.8%",
+    medianPrice: "$400,000",
+    priceChange: "ZIP 89014 median, Nov 2026 (Rechat)",
     description: "Established Henderson community with mature landscaping and excellent amenities",
     highlights: ["Golf Courses", "Walking Trails", "The District", "Mature Trees"],
     bestFor: "Established families, golfers, professionals",
@@ -51,8 +51,8 @@ const neighborhoods = [
   {
     name: "The Ridges",
     slug: "the-ridges",
-    medianPrice: "$2,500,000",
-    priceChange: "+8.5%",
+    medianPrice: "$1,000,000",
+    priceChange: "ZIP 89135 median, Nov 2026 (Rechat)",
     description: "Ultra-luxury guard-gated community with custom estates and celebrity residents",
     highlights: ["Guard-Gated", "Custom Estates", "Bear's Best Golf", "Strip Views"],
     bestFor: "Luxury buyers, celebrities, executives",
@@ -60,8 +60,8 @@ const neighborhoods = [
   {
     name: "Southern Highlands",
     slug: "southern-highlands",
-    medianPrice: "$750,000",
-    priceChange: "+7.2%",
+    medianPrice: "$497,450",
+    priceChange: "ZIP 89141 median, Nov 2026 (Rechat)",
     description: "Master-planned luxury community with championship golf and mountain views",
     highlights: ["Golf Community", "Guard-Gated", "Mountain Views", "Luxury Amenities"],
     bestFor: "Golfers, luxury buyers, families",
@@ -69,8 +69,8 @@ const neighborhoods = [
   {
     name: "North Las Vegas",
     slug: "north-las-vegas",
-    medianPrice: "$385,000",
-    priceChange: "+3.2%",
+    medianPrice: "$408,000",
+    priceChange: "City of North Las Vegas median, Nov 2026 (Rechat)",
     description: "Rapidly growing area with affordable new construction communities",
     highlights: ["New Construction", "Affordable", "Growing Area"],
     bestFor: "First-time buyers, move-up buyers, investors",
@@ -78,8 +78,8 @@ const neighborhoods = [
   {
     name: "Skye Canyon",
     slug: "skye-canyon",
-    medianPrice: "$550,000",
-    priceChange: "+5.5%",
+    medianPrice: "$532,000",
+    priceChange: "ZIP 89166 median, Nov 2026 (Rechat)",
     description: "Newer master-planned community in northwest Las Vegas with mountain views",
     highlights: ["New Homes", "Mountain Views", "Skye Center", "Nearby public schools"],
     bestFor: "Move-up buyers, outdoor enthusiasts, commuters",
@@ -87,8 +87,8 @@ const neighborhoods = [
   {
     name: "Centennial Hills",
     slug: "centennial-hills",
-    medianPrice: "$495,000",
-    priceChange: "+4.8%",
+    medianPrice: "$564,888",
+    priceChange: "ZIP 89149 median, Nov 2026 (Rechat)",
     description: "Northwest Las Vegas community with mountain proximity and family amenities",
     highlights: ["Mountain Access", "Parks", "Shopping"],
     bestFor: "Families, outdoor lovers, professionals",
@@ -96,8 +96,8 @@ const neighborhoods = [
   {
     name: "Inspirada",
     slug: "inspirada",
-    medianPrice: "$525,000",
-    priceChange: "+5.0%",
+    medianPrice: "$478,250",
+    priceChange: "ZIP 89044 median, Nov 2026 (Rechat)",
     description: "Henderson master-planned community with resort-style living and modern homes",
     highlights: ["Resort Pools", "Walking Trails", "New Construction", "Nearby public schools"],
     bestFor: "Families, active adults, new home buyers",
@@ -105,8 +105,8 @@ const neighborhoods = [
   {
     name: "Mountains Edge",
     slug: "mountains-edge",
-    medianPrice: "$475,000",
-    priceChange: "+4.5%",
+    medianPrice: "$469,750",
+    priceChange: "ZIP 89178 median, Nov 2026 (Rechat)",
     description: "Southwest Las Vegas master-planned community with mountain views and parks",
     highlights: ["Mountain Views", "Parks", "Growing Area", "Affordable Luxury"],
     bestFor: "Families, commuters, value-seekers",
@@ -151,7 +151,7 @@ export default function NeighborhoodsPage() {
                     </div>
                     <div className="text-right">
                       <div className="font-bold text-slate-900">{neighborhood.medianPrice}</div>
-                      <div className="text-sm text-green-600">{neighborhood.priceChange} YoY</div>
+                      <div className="text-xs text-slate-500">{neighborhood.priceChange}</div>
                     </div>
                   </div>
                   <p className="text-slate-600 text-sm mb-4">{neighborhood.description}</p>
@@ -237,7 +237,7 @@ export default function NeighborhoodsPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />

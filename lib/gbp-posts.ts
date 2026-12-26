@@ -18,17 +18,17 @@ export interface GBPPost {
 // Template posts - Rotate these weekly
 export const gbpPostTemplates: GBPPost[] = [
   {
-    id: "market-update-jan-2026",
+    id: "market-update-nov-2026",
     type: "update",
-    title: "Las Vegas Real Estate Market Update - January 2026",
-    content: `The Las Vegas housing market remains strong heading into 2026! Here's what buyers and sellers need to know:
+    title: "Las Vegas Real Estate Market Update - November 2026",
+    content: `Las Vegas Valley, November 2026 (Source: Las Vegas REALTORS®):
 
-📊 Median home price: $450,000 (+4.2% YoY)
-🏠 Active listings: 4,850 homes
-⏱️ Average days on market: 28 days
-📈 Inventory: 2.1 months (seller's market)
+📊 Median single-family price: $476,000 (down 2.7% from a year earlier)
+🏠 Single-family homes without offers: 7,753 (up 10.2%)
+⏱️ 69.2% of homes sold within 60 days
+📈 Nearly a 7-month supply (five months a year earlier)
 
-Whether you're buying your first home in Henderson, selling in Summerlin, or looking at 55+ communities like Sun City, now is a great time to make your move.
+Whether you're buying your first home in Henderson, selling in Summerlin, or looking at 55+ communities like Sun City, ask for the numbers on your street.
 
 Call Dr. Jan Duffy at (702) 500-1955 for a free market analysis of your home or neighborhood.`,
     cta: {
@@ -94,9 +94,9 @@ Schedule a community tour: (702) 500-1955`,
 Dr. Jan Duffy guides first-time buyers through every step—from pre-approval to keys. Free consultation, no pressure.
 
 Popular first-time buyer neighborhoods:
-- North Las Vegas (median $385K)
-- Mountains Edge (median $475K)
-- Centennial Hills (median $495K)
+- North Las Vegas (city median $408,000, November 2026, Rechat)
+- Mountains Edge (ZIP 89178 median $469,750, November 2026, Rechat)
+- Centennial Hills (ZIP 89149 median $564,888, November 2026, Rechat)
 
 Call (702) 500-1955 to start your homeownership journey.`,
     cta: {
@@ -118,10 +118,10 @@ Call (702) 500-1955 to start your homeownership journey.`,
 4️⃣ Address minor repairs before listing
 5️⃣ Work with an agent who knows your neighborhood
 
-Current seller stats:
-📈 +4.2% appreciation YoY
-⏱️ 28 days average time to sell
-💰 98.5% list-to-sale ratio
+Las Vegas Valley, November 2026 (Las Vegas REALTORS®):
+📉 Median single-family price $476,000, down 2.7% from a year earlier
+⏱️ 69.2% of homes sold within 60 days
+💰 26.7% of buyers paid cash
 
 Get a free home valuation from Dr. Jan Duffy: (702) 500-1955`,
     cta: {
