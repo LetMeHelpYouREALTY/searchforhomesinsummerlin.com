@@ -284,8 +284,7 @@ export default function HomeValuationPage() {
                 <MapPin className="h-8 w-8 text-blue-600 mb-4" />
                 <h3 className="font-bold text-slate-900 mb-2">Location & Neighborhood</h3>
                 <p className="text-slate-600 text-sm">
-                  Summerlin commands 20-40% premiums over comparable homes in other areas. School
-                  zones, HOA quality, and proximity to amenities significantly impact value.
+                  Summerlin commands 20-40% premiums over comparable homes in other areas. HOA quality, and proximity to amenities significantly impact value.
                 </p>
               </div>
               <div className="bg-white rounded-lg p-6 shadow-sm">

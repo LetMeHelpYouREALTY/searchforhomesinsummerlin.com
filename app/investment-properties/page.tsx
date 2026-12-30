@@ -107,20 +107,6 @@ export default function InvestmentPropertiesPage() {
             </p>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-slate-50 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Las Vegas rental yields are among the best in the country right now. But you need
-                to know which neighborhoods are appreciating and which have peaked. Not all zip
-                codes perform equally—I help investors identify the properties with the best
-                combination of cash flow and appreciation potential."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, BHHS Nevada Properties
-              </cite>
-            </div>
-          </section>
 
           {/* Investment Services */}
           <section className="mb-16 max-w-5xl mx-auto">
@@ -246,31 +232,31 @@ export default function InvestmentPropertiesPage() {
                 <p className="text-slate-600 mb-4">
                   <strong>Best for: Cash flow investors.</strong> $408,000 median sale price in November 2026 (Source: Rechat market data, November 2026)
                   with lower entry prices. Growing population as Amazon, Fanatics, and other employers
-                  expand. School quality varies by area—research specific zones.
+                  expand. School assignments vary by address—check zoning with CCSD.
                 </p>
                 <div className="grid grid-cols-3 gap-4 text-sm">
                   <div><span className="font-medium">Entry:</span> $350K-$450K</div>
                   <div><span className="font-medium">Rent:</span> Ask for current rent comps</div>
-                  <div><span className="font-medium">Tenant Pool:</span> Working families, warehouse workers</div>
+                  <div><span className="font-medium">Tenant Pool:</span> Warehouse and logistics workers</div>
                 </div>
               </div>
               <div className="bg-white rounded-xl p-6">
                 <h3 className="font-bold text-xl text-slate-900 mb-2">Henderson</h3>
                 <p className="text-slate-600 mb-4">
-                  <strong>Best for: Balanced investors.</strong> Premium tenant quality, nearby public schools,
+                  <strong>Best for: Balanced investors.</strong> Premium tenant quality, parks,
                   with homes across a wide price range. Compare rent comps against price before you buy.
                 </p>
                 <div className="grid grid-cols-3 gap-4 text-sm">
                   <div><span className="font-medium">Entry:</span> $450K-$600K</div>
                   <div><span className="font-medium">Rent:</span> Ask for current rent comps</div>
-                  <div><span className="font-medium">Tenant Pool:</span> Professionals, families, retirees</div>
+                  <div><span className="font-medium">Tenant Pool:</span> Professionals and long-term renters</div>
                 </div>
               </div>
               <div className="bg-white rounded-xl p-6">
                 <h3 className="font-bold text-xl text-slate-900 mb-2">Summerlin</h3>
                 <p className="text-slate-600 mb-4">
                   <strong>Best for: Appreciation investors.</strong> Premium neighborhood; ZIP 89135 had a $1,000,000 median sale price in November 2026 (Source: Rechat market data, November 2026). Higher prices but exceptional tenant quality and
-                  very low vacancy. Best-in-class schools and amenities.
+                  very low vacancy. Parks, trails, and amenities.
                 </p>
                 <div className="grid grid-cols-3 gap-4 text-sm">
                   <div><span className="font-medium">Entry:</span> $550K-$800K</div>

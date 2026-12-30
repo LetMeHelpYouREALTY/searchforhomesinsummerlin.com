@@ -243,7 +243,7 @@ export default function SunCitySummerlinPage() {
                 <div>
                   <strong className="text-slate-900">Community with mature landscaping</strong>
                   <p className="text-slate-600 text-sm">
-                    No construction noise, trees and vegetation fully grown, neighborhood character established
+                    No construction noise, trees and vegetation fully grown, mature neighborhood character
                   </p>
                 </div>
               </div>
@@ -268,21 +268,6 @@ export default function SunCitySummerlinPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Sun City Summerlin offers the best value in Las Vegas 55+ living. Where else can
-                you get three golf courses, four rec centers, and 100+ clubs for under $200/month?
-                As a <strong>Berkshire Hathaway HomeServices</strong> agent, I help buyers navigate
-                the community's various neighborhoods to find the perfect fit—whether they want
-                golf course views, mountain views, or proximity to their favorite rec center."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, Berkshire Hathaway HomeServices Nevada Properties
-              </cite>
-            </div>
-          </section>
 
           {/* CTA */}
           <section className="text-center bg-amber-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">

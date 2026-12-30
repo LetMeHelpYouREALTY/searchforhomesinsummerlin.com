@@ -28,25 +28,25 @@ const neighborhoods = [
     priceChange: "Median by ZIP 89134, 89135, 89138, 89144, Nov 2026 (Rechat)",
     description: "Premier master-planned community with parks, trails, and nearby public schools",
     highlights: ["150+ Parks", "Nearby Public Schools", "Red Rock Views", "Downtown Summerlin"],
-    bestFor: "Families, professionals, outdoor enthusiasts",
+    bestFor: "Parks, trails, Red Rock access",
   },
   {
     name: "Henderson",
     slug: "henderson",
     medianPrice: "$472,375",
     priceChange: "City of Henderson median, Nov 2026 (Rechat)",
-    description: "Nevada's second-largest city known for parks, schools, and master-planned living",
+    description: "Nevada's second-largest city known for parks and master-planned living",
     highlights: ["Public Crime Maps", "Nearby Public Schools", "Lake Las Vegas", "Green Valley"],
-    bestFor: "Families, retirees, commuters",
+    bestFor: "Parks, recreation centers, commuter access",
   },
   {
     name: "Green Valley",
     slug: "green-valley",
     medianPrice: "$400,000",
     priceChange: "ZIP 89014 median, Nov 2026 (Rechat)",
-    description: "Established Henderson community with mature landscaping and excellent amenities",
+    description: "Henderson community with mature landscaping, golf courses, and walking trails",
     highlights: ["Golf Courses", "Walking Trails", "The District", "Mature Trees"],
-    bestFor: "Established families, golfers, professionals",
+    bestFor: "Mature landscaping, golf, walking trails",
   },
   {
     name: "The Ridges",
@@ -64,7 +64,7 @@ const neighborhoods = [
     priceChange: "ZIP 89141 median, Nov 2026 (Rechat)",
     description: "Master-planned luxury community with championship golf and mountain views",
     highlights: ["Golf Community", "Guard-Gated", "Mountain Views", "Luxury Amenities"],
-    bestFor: "Golfers, luxury buyers, families",
+    bestFor: "Golf, guard-gated villages, mountain views",
   },
   {
     name: "North Las Vegas",
@@ -89,9 +89,9 @@ const neighborhoods = [
     slug: "centennial-hills",
     medianPrice: "$564,888",
     priceChange: "ZIP 89149 median, Nov 2026 (Rechat)",
-    description: "Northwest Las Vegas community with mountain proximity and family amenities",
+    description: "Northwest Las Vegas community with mountain proximity, parks, and shopping",
     highlights: ["Mountain Access", "Parks", "Shopping"],
-    bestFor: "Families, outdoor lovers, professionals",
+    bestFor: "Mountain access, parks, shopping",
   },
   {
     name: "Inspirada",
@@ -100,7 +100,7 @@ const neighborhoods = [
     priceChange: "ZIP 89044 median, Nov 2026 (Rechat)",
     description: "Henderson master-planned community with resort-style living and modern homes",
     highlights: ["Resort Pools", "Walking Trails", "New Construction", "Nearby public schools"],
-    bestFor: "Families, active adults, new home buyers",
+    bestFor: "Resort pools, trails, new construction",
   },
   {
     name: "Mountains Edge",
@@ -109,7 +109,7 @@ const neighborhoods = [
     priceChange: "ZIP 89178 median, Nov 2026 (Rechat)",
     description: "Southwest Las Vegas master-planned community with mountain views and parks",
     highlights: ["Mountain Views", "Parks", "Growing Area", "Affordable Luxury"],
-    bestFor: "Families, commuters, value-seekers",
+    bestFor: "Parks, trails, commuter access",
   },
 ];
 
@@ -170,21 +170,6 @@ export default function NeighborhoodsPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-slate-50 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Every Las Vegas neighborhood has its own personality. Whether you want the
-                parks of Summerlin, the established charm of Green Valley, or the
-                luxury of The Ridges, I'll help you find the community that matches your lifestyle.
-                That's the Berkshire Hathaway HomeServices difference—personalized guidance backed
-                by local expertise."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, BHHS Nevada Properties
-              </cite>
-            </div>
-          </section>
 
           {/* Neighborhood Services */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
@@ -201,7 +186,7 @@ export default function NeighborhoodsPage() {
                 <GraduationCap className="h-12 w-12 text-blue-400 mx-auto mb-3" />
                 <h3 className="font-bold mb-2">School Research</h3>
                 <p className="text-slate-400 text-sm">
-                  Detailed school district information, ratings, and enrollment guidance
+                  School names, CCSD zoning lookups, and enrollment guidance
                 </p>
               </div>
               <div className="text-center">

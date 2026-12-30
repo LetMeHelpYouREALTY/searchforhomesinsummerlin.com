@@ -210,7 +210,7 @@ export default function BuyersPage() {
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Las Vegas offers diverse neighborhoods for every lifestyle and budget. Whether you're 
-              seeking luxury estates in guard-gated communities, family homes near nearby public schools, 
+              seeking luxury estates in guard-gated communities, larger homes near public schools, 
               or affordable new construction, Dr. Jan helps you find the perfect neighborhood. Here's 
               a quick guide to median prices and what each area offers.
             </p>
@@ -423,8 +423,8 @@ export default function BuyersPage() {
                   a: "In November 2026 the Las Vegas Valley had nearly a 7-month supply of homes, up from five months a year earlier (Las Vegas REALTORS®), which gives buyers more room to negotiate. Well-priced homes in desirable areas like Summerlin and Henderson often receive multiple offers within the first week. Having a pre-approval and experienced agent gives you a significant advantage.",
                 },
                 {
-                  q: "What are the best neighborhoods for families in Las Vegas?",
-                  a: "Summerlin, Henderson (Green Valley, Inspirada), and Centennial Hills are top choices for families, offering nearby public schools, parks, and community amenities. Dr. Jan can match you with the right neighborhood based on your priorities—schools, commute, budget, and lifestyle.",
+                  q: "Which Las Vegas neighborhoods have the most parks and larger floor plans?",
+                  a: "Summerlin, Henderson (Green Valley, Inspirada), and Centennial Hills offer larger floor plans, parks, trails, and community amenities. School assignments vary by address—check zoning with CCSD. Dr. Jan can match you with the right neighborhood based on your priorities—commute, budget, and lifestyle.",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">

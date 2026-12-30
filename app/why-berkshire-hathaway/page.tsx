@@ -222,16 +222,6 @@ export default function WhyBerkshireHathawayPage() {
                   Meet Dr. Jan Duffy →
                 </Link>
               </div>
-              <div className="bg-slate-100 rounded-lg p-8">
-                <blockquote className="text-lg text-slate-700 italic mb-4">
-                  "When clients ask why they should choose a Berkshire Hathaway HomeServices agent,
-                  I tell them: you're not just getting me—you're getting a global network of 50,000
-                  agents, world-class marketing, and a brand that's synonymous with trust."
-                </blockquote>
-                <cite className="text-slate-900 font-semibold">
-                  — Dr. Jan Duffy, BHHS Nevada Properties
-                </cite>
-              </div>
             </div>
           </section>
 

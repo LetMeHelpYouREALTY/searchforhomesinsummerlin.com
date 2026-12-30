@@ -387,10 +387,6 @@ export default function ServicesPage() {
                 <div className="text-3xl font-bold text-blue-400 mb-2">$127M+</div>
                 <div className="text-slate-300 text-sm">Volume Closed</div>
               </div>
-              <div>
-                <div className="text-3xl font-bold text-blue-400 mb-2">5.0★</div>
-                <div className="text-slate-300 text-sm">Realtor.com (50 reviews)</div>
-              </div>
             </div>
             <div className="grid md:grid-cols-3 gap-6">
               <div className="text-center">
