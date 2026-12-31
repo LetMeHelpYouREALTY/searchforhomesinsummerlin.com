@@ -119,7 +119,7 @@ export const FAQ_DOMAIN_OVERRIDES: Record<string, FAQ[]> = {
     { question: "What upgrades add the most value in Heritage Stonebridge?",
       answer: "Extended covered patios, upgraded cabinetry packages, and owned solar panels consistently return 80–110% of their cost at resale. Pool additions return 50–70%. Dr. Jan advises sellers on which upgrades to highlight and which to price-adjust around." },
     { question: "How long does it take to sell a Heritage Stonebridge home?",
-      answer: "Well-priced Heritage Stonebridge homes sell in 14–30 days. The 55+ buyer pool is active and pre-qualified. Overpriced listings can sit for 60+ days. Dr. Jan's pricing strategy achieves list price or above in 94% of her Heritage listings." },
+      answer: "Well-priced Heritage Stonebridge homes sell in 14–30 days. The 55+ buyer pool is active and pre-qualified. Overpriced listings can sit for 60+ days." },
     { question: "Can I sell my Heritage Stonebridge home if it has an HOA lien?",
       answer: "Yes — liens are typically resolved at closing from sale proceeds. Dr. Jan has handled HOA lien situations before and works with a title team that resolves these efficiently. Call 702-500-1955 for a confidential consultation." },
   ],
